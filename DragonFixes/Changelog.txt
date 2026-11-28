@@ -1,3 +1,5 @@
+** Unreleased
+ - Fix CL cap on Undeath To Death and update it's description
 ** 1.38.0
  - Allow circumstance bonuses to stack
  - Stop applying some fixes that Yogurt does if their mod is detected (hard to tell exactly what they've done)

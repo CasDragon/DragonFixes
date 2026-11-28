@@ -43,12 +43,12 @@ public class DLC5_UpgradedSithhudRodItem
             e is ContextActionApplyBuff c && c.Buff.AssetGuidThreadSafe == cantAct);
         var x = buffAddFact?.Activated.Actions?.Where(a => a != y);
         if (x != null)
-            buffAddFact?.Activated.Actions = [.. x.ToList()];
+            buffAddFact?.Activated.Actions = [.. x];
         var z = buffAddFact?.Deactivated.Actions.FirstOrDefault(e =>
             e is ContextActionApplyBuff c && c.Buff.AssetGuidThreadSafe == cantAct);
         var v = buffAddFact?.Deactivated.Actions?.Where(a => a != z);
         if (v != null)
-            buffAddFact?.Activated.Actions = [.. v.ToList()];
+            buffAddFact?.Activated.Actions = [.. v];
     }
 
     [DragonConfigure]
