@@ -1,16 +1,17 @@
-﻿using BlueprintCore.Blueprints.Configurators.DialogSystem;
+﻿using BlueprintCore.Utils;
+using DragonLibrary.Utils;
+using Kingmaker.DialogSystem.Blueprints;
+using Kingmaker.Localization.Shared;
 
-namespace DragonFixes.Fixes
+namespace DragonFixes.Fixes;
+
+internal class TestFixes
 {
-    internal class TestFixes
+    [DragonConfigure]
+    public static void LocalizationNonsense()
     {
-       // [DragonConfigure]
-       // Test to make sure it worked, but I would need to get localization for the normal key for every other language to not make it show English
-        public static void LocalizationNonsense()
-        {
-            CueConfigurator.For("0df3b5e250906534eac207b3dc5a5d07")
-                .SetText(Main.breetypokey)
-                .Configure();
-        }
+        var cue = BlueprintTool.TryGet<BlueprintCue>("0df3b5e250906534eac207b3dc5a5d07", out var bcue);
+        if (!cue) return;
+        LocalizedStringHelper.ReplaceString(bcue?.Text.m_Key, Main.breetypo, Locale.enGB);
     }
 }
