@@ -2,11 +2,8 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
-using Kingmaker;
 using Kingmaker.RuleSystem.Rules;
-using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Abilities;
-using Kingmaker.UnitLogic.FactLogic;
 
 namespace DragonFixes.Patches;
 
@@ -46,28 +43,4 @@ public class RuleCollectMetamagicPatch
 
         return matcher.InstructionEnumeration();
     }
-    
-    /*[HarmonyPatch(typeof(RuleCollectMetamagic), nameof(RuleCollectMetamagic.AddMetamagic))]
-    [HarmonyPrefix]
-    public static bool AddMetamagicPatch(RuleCollectMetamagic __instance, Feature metamagicFeature)
-    {
-        AddMetamagicFeat component = metamagicFeature.GetComponent<AddMetamagicFeat>();
-        if (component == null)
-        {
-            return false;
-        }
-        Metamagic metamagic = component.Metamagic;
-        __instance.KnownMetamagics.Add(metamagicFeature);
-        switch (__instance.m_SpellLevel)
-        {
-            case < 0:
-            case >= 10:
-                return false;
-        }
-        if (__instance.Spell != null && !__instance.SpellMetamagics.Contains(metamagicFeature) && (__instance.Spell.AvailableMetamagic & metamagic) == metamagic)
-        {
-            __instance.SpellMetamagics.Add(metamagicFeature);
-        }
-        return false;
-    }*/
 }

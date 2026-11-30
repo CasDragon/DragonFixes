@@ -4,7 +4,6 @@ using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.Designers.Mechanics.Facts;
 using Kingmaker.RuleSystem.Rules.Abilities;
 using Kingmaker.UnitLogic.Parts;
-using Kingmaker.Utility;
 
 namespace DragonFixes.Patches
 {

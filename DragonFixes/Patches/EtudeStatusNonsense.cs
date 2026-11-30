@@ -4,9 +4,6 @@ using Kingmaker.AreaLogic.Etudes;
 using Kingmaker.Designers.EventConditionActionSystem.Conditions;
 using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using DragonLibrary.Utils;
 
 namespace DragonFixes.Patches
