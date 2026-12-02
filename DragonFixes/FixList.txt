@@ -171,3 +171,4 @@
 - Amplified Rod of Mortiferous Blizzard now consumes charges correctly
 - Fix CL cap on Undeath To Death spell & update it's description
 - Armor of Earth, the major blessing for Earth, now gives correct ability instead of Destruction major ability
+- Zon-Kuthon's Suffocating Caress (Armor) now properly has electric damage on full attack instead of just first attack
