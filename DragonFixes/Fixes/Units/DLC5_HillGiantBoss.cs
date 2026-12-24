@@ -16,6 +16,7 @@ public class DLC5_HillGiantBoss
         DragonHelpers.RemoveComponent<SpellImmunityToSpellDescriptor>(bp);
         FeatureConfigurator.For(bp)
             .AddBuffDescriptorImmunity(descriptor: SpellDescriptor.Cold)
+            .AddSpellImmunityToSpellDescriptor(descriptor: SpellDescriptor.Death | SpellDescriptor.ChannelNegativeHarm | SpellDescriptor.NegativeLevel)
             .Configure();
     }
 }
