@@ -172,3 +172,7 @@
 - Fix CL cap on Undeath To Death spell & update it's description
 - Armor of Earth, the major blessing for Earth, now gives correct ability instead of Destruction major ability
 - Zon-Kuthon's Suffocating Caress (Armor) now properly has electric damage on full attack instead of just first attack
+- Halo's Holy Aura (Angel feature) now applies correct buff to KC
+- Barsag the Chief (DLC5 boss) now can be targeted with Cold spells. This allows Remorseless Cold to work on it. It's still immune to cold damage and buffs otherwise
+- Artifice Domain now correctly gives spells to Ecclesitheurge 
+- Devil's Dominate Monster ability now should correctly scale off your MR instead of only Devil levels

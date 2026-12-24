@@ -12,6 +12,18 @@ namespace DragonFixes.Fixes.UnitFeatures;
 
 public class Domains
 {
+    // Artifice
+    [DragonConfigure]
+    public static void ArtificeNonsense()
+    {
+        Main.log.Log("Patching ArtificeDomainAllowed to add special spell list for EcclesitheurgeArchetype");
+        FeatureConfigurator.For(FeatureRefs.ArtificeDomainAllowed)
+            .AddSpecialSpellListForArchetype(characterClass: CharacterClassRefs.ClericClass.ToString(),
+                archetype: ArchetypeRefs.EcclesitheurgeArchetype.ToString(),
+                spellList: SpellListRefs.ArtificeDomainSpellList.ToString())
+            .Configure();
+    }
+    
     // Death Domain
     [DragonConfigure]
     public static void PatchDeathDomainAllowedSeparatist()
