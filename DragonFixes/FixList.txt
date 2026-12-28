@@ -177,3 +177,4 @@
 - Artifice Domain now correctly gives spells to Ecclesitheurge 
 - Devil's Dominate Monster ability now should correctly scale off your MR instead of only Devil levels
 - Fix issue where starting a bardic performance within range of another song can remove that song's buff (e.g. Insightful Contemplation + Bard song)
+- Mounted combat: a mount no longer gets stuck waiting if its rider never attacks. -Fix from Tia
