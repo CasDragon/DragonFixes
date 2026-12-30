@@ -176,3 +176,4 @@
 - Barsag the Chief (DLC5 boss) now can be targeted with Cold spells. This allows Remorseless Cold to work on it. It's still immune to cold damage and buffs otherwise
 - Artifice Domain now correctly gives spells to Ecclesitheurge 
 - Devil's Dominate Monster ability now should correctly scale off your MR instead of only Devil levels
+- Fix issue where starting a bardic performance within range of another song can remove that song's buff (e.g. Insightful Contemplation + Bard song)
