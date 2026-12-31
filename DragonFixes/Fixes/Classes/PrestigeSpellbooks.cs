@@ -145,4 +145,14 @@ internal class PrestigeSpellbooks
                  .Where(p => p.Features.Contains(standard) && !p.Features.Contains(option)))
             required.m_Features = [.. required.m_Features, option.ToReference<BlueprintFeatureReference>()];
     }
+
+    [DragonConfigure]
+    public static void PatchDragonDiscipleSorcerers()
+    {
+        Main.log.Log("Adding the Sage and Empyreal Sorcerer spellbooks to Dragon Disciple");
+        var dragonDisciple = FeatureSelectionRefs.DragonDiscipleSpellbookSelection.Reference.Get();
+        var sorcerer = FeatureReplaceSpellbookRefs.DragonDiscipleSorcerer.Reference.Get();
+        AddSpellbook(dragonDisciple, sorcerer, SpellbookRefs.SageSpellbook.Reference.Get(), "DragonDiscipleSage", Guids.DragonDiscipleSage);
+        AddSpellbook(dragonDisciple, sorcerer, SpellbookRefs.EmpyrealSpellbook.Reference.Get(), "DragonDiscipleEmpyreal", Guids.DragonDiscipleEmpyreal);
+    }
 }

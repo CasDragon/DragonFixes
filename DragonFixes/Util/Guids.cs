@@ -1,4 +1,4 @@
-namespace DragonFixes.Util
+﻿namespace DragonFixes.Util
 {
     internal class Guids
     {
@@ -8,7 +8,9 @@ namespace DragonFixes.Util
         public const string grapplinginfusionproperty = "6B63A3AB-1753-421D-A24C-B4F3CB6C6067";
         public const string MountedMasterBuff = "2F64140C-55B0-41A3-BD0A-F2F82383247E";
         public const string ArcaneTricksterNumerianCompanion = "E5C2B745-5F67-412F-B2E8-C69BD5BD83DB";
+        public const string DragonDiscipleEmpyreal = "F8529949-FC87-4627-B58B-0384D2D6B0FE";
         public const string DragonDiscipleNumerianCompanion = "42745AE3-F3F7-4F4C-B187-30CED9CD984F";
+        public const string DragonDiscipleSage = "739BEC98-53FB-43F0-B77B-B006E2B1FDE2";
         public const string EldritchKnightNumerianCompanion = "2016414B-206E-4DCF-AF43-F7DCB0DE6E91";
         public const string HellknightSigniferLivingGrimoire = "47820B3A-B45D-462E-8394-64E0655864E0";
         public const string HellknightSigniferMasterSpy = "7A0D1F33-5852-4223-B78A-7245A59D56C7";
