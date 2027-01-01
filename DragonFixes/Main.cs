@@ -36,7 +36,7 @@ namespace DragonFixes
             entry = modEntry;
             log = modEntry.Logger;
             HarmonyInstance = new Harmony(modEntry.Info.Id);
-            HarmonyInstance.PatchAll(Assembly.GetExecutingAssembly());
+            HarmonyInstance.PatchAllUncategorized(Assembly.GetExecutingAssembly());
             return true;
         }
         [HarmonyPatch(typeof(BlueprintsCache))]
