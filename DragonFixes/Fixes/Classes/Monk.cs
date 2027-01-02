@@ -50,5 +50,15 @@ namespace DragonFixes.Fixes.Classes
                     group: Prerequisite.GroupType.Any)
                 .Configure();
         }
+        
+        // Sohei
+        [DragonConfigure]
+        public static void PatchSoheiFlurry()
+        {
+            Main.log.Log("Patching SoheiFlurryOfBlowsUnlock6level to remove old flurry");
+            FeatureConfigurator.For(FeatureRefs.SoheiFlurryOfBlowsUnlock6level)
+                .AddRemoveFeatureOnApply(FeatureRefs.SoheiFlurryOfBlowsUnlock.ToString())
+                .Configure();
+        }
     }
 }
